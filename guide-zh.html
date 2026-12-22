@@ -6,9 +6,25 @@
 <title>产品介绍与简版操作手册 · 小咖书 Grindiary</title>
 <meta name="description" content="小咖书（Grindiary）产品介绍与简版操作手册：拍照测咖啡粉粒径、豆仓、萃取记录、调磨建议；含免费与 Pro 说明、拍摄定标说明与隐私说明。">
 <link rel="stylesheet" href="style.css">
+<meta name="robots" content="noindex,nofollow">
+<script src="guide-gate.js" defer></script>
 </head>
 <body class="guide">
-<main>
+<div id="guide-gate" class="gate" role="dialog" aria-modal="true" aria-labelledby="gate-title">
+  <div class="gate-card">
+    <div class="kicker">PRIVATE PREVIEW</div>
+    <h2 id="gate-title">私密预览</h2>
+    <p>产品介绍与简版操作手册暂未公开发布，请输入访问密码。</p>
+    <form id="gate-form" autocomplete="off">
+      <label for="gate-password">访问密码</label>
+      <input id="gate-password" type="password" autocomplete="off" autofocus aria-label="访问密码">
+      <button type="submit">解锁阅读</button>
+    </form>
+    <p id="gate-error" class="gate-error" role="alert"></p>
+    <p class="note">仅限受邀预览，请勿转发链接。解锁状态仅保留在当前标签页会话中。</p>
+  </div>
+</div>
+<main id="guide-main" hidden>
 <nav class="topnav">
   <a href="index.html">← 小咖书 · Grindiary</a>
   <span class="navlinks"><a href="guide-zh.html" class="active">中文</a> · <a href="guide-en.html">English</a> · <a href="support.html">支持</a> · <a href="privacy.html">隐私</a></span>

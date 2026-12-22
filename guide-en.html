@@ -6,9 +6,25 @@
 <title>Product overview &amp; quick-start guide · Grindiary</title>
 <meta name="description" content="Grindiary (小咖书) product overview and quick-start guide: photo particle-size analysis for coffee grounds, bean shelf, brew log, dial-in suggestions, free vs Pro, reference objects and privacy.">
 <link rel="stylesheet" href="style.css">
+<meta name="robots" content="noindex,nofollow">
+<script src="guide-gate.js" defer></script>
 </head>
 <body class="guide">
-<main>
+<div id="guide-gate" class="gate" role="dialog" aria-modal="true" aria-labelledby="gate-title">
+  <div class="gate-card">
+    <div class="kicker">PRIVATE PREVIEW</div>
+    <h2 id="gate-title">Private preview</h2>
+    <p>The product overview and quick-start guide aren’t public yet. Enter the access password to continue.</p>
+    <form id="gate-form" autocomplete="off">
+      <label for="gate-password">Access password</label>
+      <input id="gate-password" type="password" autocomplete="off" autofocus aria-label="Access password">
+      <button type="submit">Unlock guide</button>
+    </form>
+    <p id="gate-error" class="gate-error" role="alert"></p>
+    <p class="note">For invited preview only — please don’t share the link. Unlock lasts for this browser-tab session.</p>
+  </div>
+</div>
+<main id="guide-main" hidden>
 <nav class="topnav">
   <a href="index.html">← Grindiary</a>
   <span class="navlinks"><a href="guide-zh.html">中文</a> · <a href="guide-en.html" class="active">English</a> · <a href="support.html">Support</a> · <a href="privacy.html">Privacy</a></span>
