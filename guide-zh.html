@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>产品介绍与简版操作手册 · 小咖书 Grindiary</title>
+<meta name="description" content="小咖书（Grindiary）产品介绍与简版操作手册：拍照测咖啡粉粒径、豆仓、萃取记录、调磨建议；含免费与 Pro 说明、拍摄定标说明与隐私说明。">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="guide">
+<main>
+<nav class="topnav">
+  <a href="index.html">← 小咖书 · Grindiary</a>
+  <span class="navlinks"><a href="guide-zh.html" class="active">中文</a> · <a href="guide-en.html">English</a> · <a href="support.html">支持</a> · <a href="privacy.html">隐私</a></span>
+</nav>
+
+<section class="hero">
+  <div class="kicker">GRINDIARY · 小咖书 · 产品介绍 &amp; 简版操作手册</div>
+  <h1>一本会测粒径的<br>咖啡手账</h1>
+  <p class="sub">查看咖啡粉 → 看懂 D50 → 记住这一杯 → 调好下一杯</p>
+  <p class="lead">小咖书把手机变成一本实用的咖啡手账：在咖啡粉旁放一张银行卡或一枚硬币，拍张照，就能看到粒径分布、D10 / D50 / D90 与综合判定；再把豆仓、磨豆机、萃取记录、风味和外观测量收在同一处，让“下一杯怎么调”有据可依。</p>
+  <figure><img src="guide-feature.png" alt="Grindiary 小咖书：Coffee notebook &amp; grind analysis / 会测粒径的咖啡手账"></figure>
+  <div class="metaline"><span class="badge">依据 v1.0 界面整理</span><span class="badge">Android（Google Play）即将上架 · iOS 后续</span><span class="badge">相对估算 · 非实验室仪器</span></div>
+</section>
+
+<nav class="toc" aria-label="目录">
+  <a href="#what">它是什么</a>
+  <a href="#setup">怎么拍 &amp; 定标</a>
+  <a href="#result">读懂结果</a>
+  <a href="#manual">5 分钟上手</a>
+  <a href="#plans">免费与 Pro</a>
+  <a href="#privacy">隐私与数据</a>
+  <a href="#faq">边界与 FAQ</a>
+</nav>
+
+<section id="what">
+  <div class="seclabel">01 · WHAT IT IS</div>
+  <h2>它是什么：拍照测量 + 咖啡手账 + 调磨建议</h2>
+  <p class="lead">为手冲、意式和日常咖啡记录而做。你不需要买实验室仪器，只要一张白纸和身边的参照物，就能把“这次比上次粗了还是细了”变成看得见的数字。</p>
+  <div class="pillars">
+    <div class="pillar"><strong>拍粉测粒径</strong><span>带参照物拍照，得到平均大小、D10 / D50 / D90、分布跨度、数量与体积分布。</span></div>
+    <div class="pillar"><strong>豆仓 + 萃取记录</strong><span>豆子、烘焙日期、价格、器具、配方、水温、评分、风味，都收在同一本手账。</span></div>
+    <div class="pillar"><strong>怎么冲更合适</strong><span>结合实测粒径、你给过的评分、烘焙度和常喝法，给出推荐和可追溯的理由。</span></div>
+    <div class="pillar"><strong>隐私优先</strong><span>无账号、无广告、无统计 SDK；Android 版不申请 INTERNET 权限，数据只存本机。</span></div>
+  </div>
+  <div class="split">
+    <div>
+      <h3>打开就是你的最近记录</h3>
+      <p>首页列出最近测量：缩略图、平均粒径、判定（手冲 / 意式浓缩 / 过渡 / 测量受限）、D10 / D50 / D90 与双分布图一角。点一条记录就能回到完整结果页。</p>
+      <p>粒径记录会自动保存到历史；免费版显示最近 3 条，Pro 解锁全部历史与趋势。想重新看旧图？结果页支持用留存原图“用当前算法重新分析”。</p>
+      <p class="imgnote">下图：4 条记录 · 首页含免费剩余次数提示与“解锁全部历史”入口。</p>
+    </div>
+    <figure><img class="shot" src="guide-home-zh.webp" alt="小咖书首页：粒径分析记录列表" loading="lazy"><figcaption>首页 · 最近的测量</figcaption></figure>
+  </div>
+  <h3>功能一览</h3>
+  <div class="grid2">
+    <div class="mini"><strong>粒径分析</strong>拍照 / 相册导入；数量分布与体积分布；D10 / D50 / D90、平均大小、标准差、分布跨度、可测下限；体积不可用或样本太差时会明确显示“测量受限”，不硬判。</div>
+    <div class="mini"><strong>豆仓</strong>豆名、烘焙商、产地、品种、处理法、烘焙度、烘焙日期、克重、价格与币种、风味描述；烘焙日期自动算养豆 / 赏味窗口；包装照自动识别（支持中文 / English 包装，其它语言手填）。</div>
+    <div class="mini"><strong>萃取记录</strong>粉量、液重、时间、水温、粉液比、流速、TDS / EY、评分、风味、缺陷；自动算单杯成本（按豆子币种，不换算汇率）；可关联到某次粒径记录。</div>
+    <div class="mini"><strong>外观与色值</strong>拍豆子外观，预估色值与目数（≥10 颗才出目数）；豆粉对照 ΔE（Pro）看同框豆 / 粉的颜色差；分组显示外观历史。</div>
+    <div class="mini"><strong>风味档案 &amp; 风味轮</strong>从你的萃取记录聚合风味标签、强度、缺陷与评分；生成一页风味轮图片（Pro 可分享）。</div>
+    <div class="mini"><strong>推荐 &amp; 备选</strong>豆详情“怎么冲更合适”：首选做法、粉液比、粉量 / 水温 / 时间，以及为什么。免费看首选 + 第一条依据；Pro 看完整依据与备选方案。</div>
+  </div>
+</section>
+
+<section id="setup">
+  <div class="seclabel">02 · HOW TO SHOOT</div>
+  <h2>怎么拍：白纸 + 参照物 + 单层粉</h2>
+  <img class="wideimg" src="guide-setup-zh.png" alt="正确拍法示意：白纸铺平、左侧放银行卡、右侧薄薄铺粉、手机正上方10–15cm" loading="lazy">
+  <div class="callout"><strong>最重要的一条：参照物决定标尺。</strong> 参照物选错或放错，会让所有粒径<strong>同比例偏大或偏小</strong>。推荐全球通用的银行卡（ISO/IEC 7810 ID-1，85.60 × 53.98 mm）。</div>
+  <div class="split rev">
+    <figure><img class="shot" src="guide-reference-zh.webp" alt="设置与关于 → 定标参照物：银行卡推荐、A4/US Letter、各国硬币与自定义直径" loading="lazy"><figcaption>我的 → 设置与关于 → 定标参照物</figcaption></figure>
+    <div>
+      <h3>先选对“定标参照物”</h3>
+      <p>路径：<strong>我的 → 设置与关于 → 定标参照物</strong>。可选项：</p>
+      <ul>
+        <li><strong>银行卡（推荐）</strong>：任意银行 / 信用卡，平放、完整入镜；全球统一 85.60 × 53.98 mm。</li>
+        <li><strong>硬币</strong>：必须选你<strong>实际放下</strong>的那一枚。内置中国 1 元 / 5 角、美国 Quarter/Nickel/Dime/Penny、欧元 1€/50c/20c、日本 100 / 500 円、加拿大 Loonie、英国 £2/20p；也支持自定义圆形直径（10–80 mm）。异形 / 多边形硬币不自动支持，请用银行卡或纸。</li>
+        <li><strong>A4 / US Letter</strong>：整张纸完整入镜，适合远拍；近拍意式请改用银行卡或硬币。</li>
+      </ul>
+      <p class="note">新安装会按系统地区给默认（中国大陆默认 1 元旧版，其它地区默认银行卡）。修改只影响下一次分析，旧记录不变。</p>
+    </div>
+  </div>
+  <h3>拍摄 5 个要点</h3>
+  <div class="grid2">
+    <div class="mini"><strong>1 · 白纸铺平</strong>一张干净白纸放在光线均匀处；尽量避开强反光与大片阴影。</div>
+    <div class="mini"><strong>2 · 参照物完整入镜</strong>银行卡平放不反光、四边完整；画面里只放一枚参照物。</div>
+    <div class="mini"><strong>3 · 粉要薄、要散</strong>单层薄薄铺开，不要堆厚、不要结团；结团会被当成粗颗粒，D50 偏粗。</div>
+    <div class="mini"><strong>4 · 手机正上方 10–15 cm</strong>镜头平行纸面，别斜拍；让参照物占画面宽 1/4 以上（整纸模式除外）。</div>
+  </div>
+  <div class="callout warn"><strong>别拍太远：</strong>太远会漏掉细粉，数量均值 / D50 可能偏粗 20–30%。结果页会显示本次“可测下限”，并给“测量受限”提示；看到提示就靠近、对焦清楚后重拍。想测意式细粉，请使用银行卡或硬币近拍。</div>
+  <figure style="margin-top:18px"><img class="wideimg" src="guide-shoot-zh.webp" alt="拍照 sheet：按当前参照物显示操作提示和更换路径" loading="lazy"><figcaption>“拍照分析”入口会按当前参照物给出提示；点“更换”可回到设置。</figcaption></figure>
+</section>
+
+<section id="result">
+  <div class="seclabel">03 · READING THE RESULT</div>
+  <h2>读懂结果页：先看判定，再看数字</h2>
+  <div class="split">
+    <figure><img class="shot" src="guide-result-zh.webp" alt="分析结果页：综合分布判定、平均大小、可测下限与颗粒数" loading="lazy"><figcaption>结果页顶部：判定 + 大数字 + 可测下限</figcaption></figure>
+    <div>
+      <h3>1 · 综合分布判定</h3>
+      <p>结果页先给一句<strong>综合分布判定</strong>：<strong>手冲</strong>（粗研磨）、<strong>意式浓缩</strong>（细研磨）、<strong>过渡区</strong>（暂不判档）或<strong>测量受限</strong>。它综合<strong>体积 D50、体积跨度、可测下限</strong>等质量门控，而不是拿数量均值直接猜。</p>
+      <p>有绑定磨豆机 / 刻度时，还会说明你记录的刻度是否与实测一致；如果冲突，以实测分布为准并提醒复核。</p>
+      <h3>2 · 大数字是“平均大小（数量口径）”</h3>
+      <p>顶部大数字（μm）是数量加权平均，旁边 ± 是标准差；<strong>它不是 D50</strong>。D50、D10、D90 在下方统计表与分布图里。平均大小对少量粗颗粒很敏感，所以判定不靠它。</p>
+    </div>
+  </div>
+  <div class="split rev">
+    <div>
+      <h3>3 · 双分布 + 统计表</h3>
+      <p><strong>数量分布（描边）</strong>看“绝大多数颗粒有多大”；<strong>体积分布（填充）</strong>看“占体积大头的是哪一段”。两者结合，才能看出是否有粗端团块。</p>
+      <ul>
+        <li><strong>D10 / D50 / D90</strong>：把颗粒按大小排队，排在 10% / 50% / 90% 位置的那颗有多大；D50 是中位粒径。</li>
+        <li><strong>分布跨度</strong>：(D90 − D10) ÷ D50。越小越集中，越大越粗细混杂；宽不等于坏，要结合萃取看。</li>
+        <li><strong>可测下限</strong>：比它更细的颗粒看不见；下限高时 D10 / D50 会偏粗。下限 &gt;150μm、颗粒太少、缺体积数据或单颗占比过高 → <strong>测量受限，暂不判档</strong>。</li>
+        <li><strong>咖啡银皮</strong>：浅黄薄片单独计数，不参与粒径统计。</li>
+      </ul>
+    </div>
+    <figure><img class="shot" src="guide-chart-zh.webp" alt="分布图与统计表：体积与数量两套口径、D10/D50/D90、跨度、可测下限" loading="lazy"><figcaption>分布图 + 统计表</figcaption></figure>
+  </div>
+  <div class="callout"><strong>结果页还可能显示：</strong>“拍得偏远”提示与重拍建议、体积不可用原因、离群颗粒说明、与上次对比、细粒偏多提醒等。看到“测量受限”时，最有效的动作通常是：靠近到 15–20cm、对焦清楚、把粉摊薄，然后重拍。</div>
+</section>
+
+<section id="manual">
+  <div class="seclabel">04 · QUICK-START MANUAL</div>
+  <h2>简版操作手册：5 分钟上手</h2>
+  <div class="steps">
+    <div class="step"><div class="stepno">1</div><div><h3>设定参照物（一次）</h3><p>打开「我的 → 设置与关于 → 定标参照物」，推荐选<strong>银行卡</strong>；如果你要用硬币，必须选你实际放下的那一枚；也可以用 A4 / US Letter 整纸或自定义圆形直径。选错会让所有粒径同比例偏差。</p></div></div>
+    <div class="step"><div class="stepno">2</div><div><h3>拍一张粉样</h3><p>点「粒径分析 → 拍照分析」或「相册」。按上面的示意图：白纸铺平，左边放参照物，右边薄薄铺一层粉，手机正上方 10–15cm。拍完自动开始分析。</p><figure><img class="miniimg" src="guide-shoot-zh.webp" alt="拍照分析入口与提示" loading="lazy"></figure></div></div>
+    <div class="step"><div class="stepno">3</div><div><h3>读结果</h3><p>先看综合判定（手冲 / 意式 / 过渡 / 测量受限），再看平均大小与 D10 / D50 / D90、分布图。留意“可测下限”“拍得偏远”“测量受限”等提示；需要时可点底部「用当前算法重新分析」，用留存原图重算（不扣分析次数）。</p></div></div>
+    <div class="step"><div class="stepno">4</div><div><h3>建豆仓</h3><p>到「咖啡豆 → 拍包装添加」：拍照或用相册选包装照，自动识别豆名、烘焙商、国家、产区、海拔、品种、处理法、风味、烘焙度与克重（<strong>支持中文 / English 包装；日韩等其它语言请手动填写</strong>）。所有识别结果都要核对、可修改。</p><p>在编辑页填克重与价格，并选择「豆价币种」（按系统地区默认，可改成 USD / EUR / JPY 等 20 种；<strong>切换币种只换显示单位，不换算金额</strong>）。保存后可在豆详情看到每 100g 参考价、养豆 / 赏味期。</p><figure><img class="miniimg" src="guide-beans-zh.webp" alt="豆仓列表：豆名、烘焙度、价格、赏味期、风味" loading="lazy"></figure></div></div>
+    <div class="step"><div class="stepno">5</div><div><h3>记一笔萃取</h3><p>到「萃取 → 记一笔萃取」：填粉量、液重、时间、水温、TDS / EY、评分、风味与缺陷；选豆子、磨豆机与刻度。保存后详情页固定显示四项：粉液比、流速、<strong>单杯成本</strong>（按豆子币种）与萃取率。</p><figure><img class="miniimg" src="guide-brew-zh.webp" alt="萃取详情：四项核心统计、成品照与建议" loading="lazy"></figure></div></div>
+    <div class="step"><div class="stepno">6</div><div><h3>让下一杯更好喝</h3><p>打开豆详情 →「怎么冲更合适」：按粒径、评分、烘焙度与常喝法给出首选做法、比例、粉量、水温、时间与理由。免费版显示首选 + 第一条依据；Pro 显示完整依据与备选方案。</p><figure><img class="miniimg" src="guide-recipe-zh.webp" alt="豆详情：怎么冲更合适与推荐理由" loading="lazy"></figure></div></div>
+    <div class="step"><div class="stepno">7</div><div><h3>外观、分享与导出（可选）</h3><p>豆详情的「外观与色值」可拍整豆，预估色值 + 目数；「豆粉对照 ΔE」是 Pro。结果页右上角「分享导出」可把整页保存或分享（Pro）。「我的 → 风味档案」可生成风味轮。</p></div></div>
+  </div>
+  <figure style="margin-top:16px"><img class="wideimg" src="guide-settings-zh.webp" alt="设置与关于：语言、定标参照物、隐私政策、联系支持、恢复购买、版本" loading="lazy"><figcaption>设置与关于：语言、定标参照物、隐私 / 支持 / 恢复购买。</figcaption></figure>
+</section>
+
+<section id="plans">
+  <div class="seclabel">05 · FREE &amp; PRO</div>
+  <h2>免费与 Pro：先免费试，觉得有用再买断</h2>
+  <table>
+    <thead><tr><th>功能</th><th>免费</th><th class="pro">Pro（一次性买断）</th></tr></thead>
+    <tbody>
+      <tr><td>粒径分析次数</td><td>下载安装当月 5 次；之后每月 1 次</td><td class="pro">无限次</td></tr>
+      <tr><td>测量历史</td><td>最近 3 条</td><td class="pro">全部历史与趋势</td></tr>
+      <tr><td>豆仓 / 萃取记录 / 基础建议</td><td>完整可用</td><td class="pro">完整可用</td></tr>
+      <tr><td>豆详情推荐依据</td><td>首选 + 第一条依据</td><td class="pro">完整依据 + 备选方案</td></tr>
+      <tr><td>豆粉对照 ΔE</td><td>—</td><td class="pro">✓</td></tr>
+      <tr><td>报告导出 / 分享</td><td>—</td><td class="pro">✓（结果页、对比、萃取、豆详情、风味轮）</td></tr>
+      <tr><td>恢复购买</td><td colspan="2">同一 Google 账号：设置与关于 → 恢复购买（或付费页「恢复购买」）；卸载重装不会丢 Pro。</td></tr>
+    </tbody>
+  </table>
+  <ul>
+    <li><strong>Pro 是一次性买断</strong>，不是订阅，不会自动续费；绑定你购买时的 Google 账号。</li>
+    <li>价格与币种由 <strong>Google Play 按地区显示</strong>（首发优惠价以应用内 / 商店显示为准，之后标准价）。</li>
+    <li>免费次数按自然月重置；对旧记录点“重新分析”不占免费次数。</li>
+    <li>没有 7 天试用；下载安装当月的 5 次分析就是你的体验期。</li>
+  </ul>
+</section>
+
+<section id="privacy">
+  <div class="seclabel">06 · PRIVATE BY DESIGN</div>
+  <h2>数据只在你手机上</h2>
+  <div class="grid2">
+    <div class="mini"><strong>无账号 · 无广告 · 无追踪</strong>没有注册登录，没有广告 SDK、统计 SDK 或崩溃上报；不申请 INTERNET / ACCESS_NETWORK_STATE 权限，也没有退出应用之外的网络请求。</div>
+    <div class="mini"><strong>本机处理</strong>粒径分析、外观色值、包装文字识别（Google ML Kit，内置模型）都在设备上完成；图片不上传。</div>
+    <div class="mini"><strong>照片去位置</strong>分析图 / 相册图保存前会重新编码，去掉 EXIF 位置信息；诊断原图留存默认关闭（最多 12 张，可随时清空）。</div>
+    <div class="mini"><strong>没有云备份</strong>记录与照片保存在应用私有目录；卸载或清除应用数据会删除全部本地记录。想保留就自行导出（Pro）。</div>
+  </div>
+  <ul>
+    <li>豆价支持 20 种常见币种；默认按系统地区，每包豆可改；<strong>只换显示单位，不做汇率换算</strong>；豆仓合计按币种分开。</li>
+    <li>参照物：默认银行卡（ISO/IEC 7810 ID-1 85.60 × 53.98 mm）；硬币预设覆盖中国、美国、欧元区、日本、加拿大、英国常见圆形硬币；也支持自定义圆形直径与 A4 / US Letter。</li>
+    <li>包装 OCR：支持中文 / English 包装；其它语言请手动填写，识别结果始终可改。</li>
+  </ul>
+  <div class="callout">隐私政策：<a href="privacy.html">grindiary.com/privacy</a>（GitHub Pages） · 支持与反馈：<a href="support.html">support.html</a> · 邮箱：<a href="mailto:mailtowy+app@gmail.com">mailtowy+app@gmail.com</a> · <a href="https://github.com/theoneyue/grindiary-site/issues">GitHub Issues</a></div>
+</section>
+
+<section id="faq">
+  <div class="seclabel">07 · LIMITS &amp; FAQ</div>
+  <h2>边界与常见问题</h2>
+  <div class="callout warn"><strong>这是相对估算工具，不是实验室粒径仪。</strong>结果受拍摄距离、对焦、纸面、光照、颗粒结团与算法分割影响。请用它对比<strong>你自己的不同杯次</strong>、辅助调磨，不要当作认证测量或绝对真值。</div>
+  <div class="faq">
+    <details open><summary>为什么显示“测量受限，暂不判档”？</summary><p>常见原因：可测下限偏高（&gt;150μm）、颗粒太少（&lt;30 颗）、缺少体积分布数据，或单颗粗颗粒占体积 &gt;25%（团块支配）。请靠近到 15–20cm、对焦清楚、把粉摊薄后重拍；不要硬看一个不可靠的档位。</p></details>
+    <details><summary>顶部的大数字为什么不等于 D50？</summary><p>大数字是“平均大小（数量口径）”，会被少量粗颗粒拉高；D50 是中位粒径，相比均值更稳。综合判定用<strong>体积 D50 / 体积跨度</strong>，并经过质量门控，而不是拿数量均值直接猜。</p></details>
+    <details><summary>为什么同一份粉，数量 D50 和体积 D50 差很多？</summary><p>体积按粒径三次方加权，粗颗粒或粘连团块会主导体积口径；数量口径对细粉更敏感。两种口径都展示，是为了让你看到“细粉多”与“粗端占体积”可能同时成立。差到 2 倍以上时通常会给出粘连提醒。</p></details>
+    <details><summary>可测下限和结果准不准有什么关系？</summary><p>比可测下限更细的颗粒在照片里看不见，会被漏计，所以 D10 / D50 会偏粗。想测意式细粉，请用银行卡 / 硬币靠近拍（10–15cm）；A4 / US Letter 整纸适合测手冲及更粗。</p></details>
+    <details><summary>我可以用任何硬币吗？</summary><p>只有设置里列出的<strong>圆形</strong>硬币预设 / 自定义圆形直径可以自动定标；必须放你选的那一枚。异形币（如英国新 £1、澳洲 50c）不自动支持，请用银行卡或纸。选错硬币直径，所有粒径会按同比例偏大或偏小。</p></details>
+    <details><summary>为什么不同国家的币种与合计不合并？</summary><p>豆价是你按买豆时币种填的参考值，小咖书不做汇率换算；同一币种才相加，混合币种分开展示（例如 CN¥147 · US$32）。Pro 价格由 Google Play 按地区显示。</p></details>
+    <details><summary>包装识别支持其它语言吗？</summary><p>内置 OCR 支持中文与拉丁字母（English 等）包装；日文、韩文、阿拉伯文、西里尔、泰文等当前版本请手动填写。所有识别结果都可修改，不阻塞保存。</p></details>
+    <details><summary>怎么删除数据 / 换手机？</summary><p>删除单条记录：历史 / 列表里选择删除；清空全部：系统设置清除应用数据或卸载。当前没有云备份 / 跨设备同步；卸载前请先导出所需报告。Pro 购买记录由 Google Play 保存，换机后用同一 Google 账号「恢复购买」。</p></details>
+    <details><summary>iOS 有吗？</summary><p>首发先做 Android（Google Play），iOS 在后续计划中；本页基于 Android v1.0 界面整理。</p></details>
+  </div>
+  <p class="endnote">手册版本：v1.0 · 2026-12-22 · 界面与功能以应用内实际版本为准。本页截图来自真机 / 模拟器英文与中文界面，部分演示数据仅用于说明。</p>
+</section>
+
+<footer>
+  <div class="footerlinks"><a href="index.html">首页</a><a href="guide-en.html">English guide</a><a href="support.html">支持</a><a href="privacy.html">隐私政策</a><a href="https://github.com/theoneyue/grindiary-site">GitHub 仓库</a></div>
+  Grindiary · 小咖书 — Coffee notebook &amp; grind analysis<br>
+  © 2026 Grindiary · 相对估算工具，非实验室测量设备。
+</footer>
+</main>
+</body>
+</html>

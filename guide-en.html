@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Product overview &amp; quick-start guide · Grindiary</title>
+<meta name="description" content="Grindiary (小咖书) product overview and quick-start guide: photo particle-size analysis for coffee grounds, bean shelf, brew log, dial-in suggestions, free vs Pro, reference objects and privacy.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="guide">
+<main>
+<nav class="topnav">
+  <a href="index.html">← Grindiary</a>
+  <span class="navlinks"><a href="guide-zh.html">中文</a> · <a href="guide-en.html" class="active">English</a> · <a href="support.html">Support</a> · <a href="privacy.html">Privacy</a></span>
+</nav>
+
+<section class="hero">
+  <div class="kicker">GRINDIARY · PRODUCT OVERVIEW &amp; QUICK-START GUIDE</div>
+  <h1>A coffee notebook that<br>measures your grind.</h1>
+  <p class="sub">See your grounds → read D50 → log the cup → dial in the next one</p>
+  <p class="lead">Grindiary turns your phone into a practical coffee notebook. Place a bank card or a coin beside your grounds, take a photo, and see the particle-size distribution, D10 / D50 / D90 and a distribution verdict. Keep beans, grinder settings, brews, flavours and appearance measurements in one calm, private place — so the next adjustment has a reason behind it.</p>
+  <figure><img src="guide-feature.png" alt="Grindiary: Coffee notebook &amp; grind analysis — 小咖书 · 会测粒径的咖啡手账"></figure>
+  <div class="metaline"><span class="badge">Based on v1.0 UI</span><span class="badge">Android (Google Play) coming soon · iOS later</span><span class="badge">Relative estimate · not a lab instrument</span></div>
+</section>
+
+<nav class="toc" aria-label="Contents">
+  <a href="#what">What it is</a>
+  <a href="#setup">How to shoot &amp; calibrate</a>
+  <a href="#result">Reading results</a>
+  <a href="#manual">5-minute guide</a>
+  <a href="#plans">Free &amp; Pro</a>
+  <a href="#privacy">Privacy</a>
+  <a href="#faq">Limits &amp; FAQ</a>
+</nav>
+
+<section id="what">
+  <div class="seclabel">01 · WHAT IT IS</div>
+  <h2>Photo measurement + coffee notebook + dial-in notes</h2>
+  <p class="lead">Made for pour-over, espresso and everyday coffee logging. No laboratory instrument needed: a sheet of white paper and a reference object beside your grounds turn “is this finer than last time?” into numbers you can see.</p>
+  <div class="pillars">
+    <div class="pillar"><strong>Measure your grind</strong><span>Photo with a reference → average size, D10 / D50 / D90, span, count and volume distributions.</span></div>
+    <div class="pillar"><strong>Beans + brew log</strong><span>Beans, roast date, price, gear, recipes, temperature, ratings and flavours in one notebook.</span></div>
+    <div class="pillar"><strong>What to try next</strong><span>Recipe suggestions based on measured particle size, your ratings, roast level and usual methods — with reasons.</span></div>
+    <div class="pillar"><strong>Private by design</strong><span>No account, no ads, no analytics SDK; the Android app does not request the INTERNET permission. Data stays on your phone.</span></div>
+  </div>
+  <div class="split">
+    <div>
+      <h3>Your recent measurements, right on the home screen</h3>
+      <p>The home screen lists recent analyses: thumbnail, average size, verdict (Pour-over / Espresso / Transition zone / Measurement limited), D10 / D50 / D90 and a glimpse of both distributions. Tap a row to open the full result.</p>
+      <p>Analyses are saved automatically. The free plan shows the latest 3 measurements; Pro unlocks full history and trends. You can also re-run an old photo with the current algorithm from its result page.</p>
+      <p class="imgnote">Below: 4 records · home screen with remaining free analyses and the unlock-history link.</p>
+    </div>
+    <figure><img class="shot" src="guide-home-en.webp" alt="Grindiary home screen: list of recent particle-size measurements" loading="lazy"><figcaption>Home · recent measurements</figcaption></figure>
+  </div>
+  <h3>What’s inside</h3>
+  <div class="grid2">
+    <div class="mini"><strong>Particle-size analysis</strong>Camera or photo library; count and volume distributions; D10 / D50 / D90, mean size, standard deviation, span and lower measurable limit. When the volume data or sample quality is weak it says “Measurement limited” instead of forcing a verdict.</div>
+    <div class="mini"><strong>Bean shelf</strong>Name, roaster, origin, variety, process, roast level, roast date, net weight, price &amp; currency, flavour notes. Roast date drives resting / peak-window hints. Bag-photo OCR fills fields from Chinese / English labels; other scripts are manual.</div>
+    <div class="mini"><strong>Brew log</strong>Dose, yield, time, water temperature, ratio, flow, TDS / EY, rating, flavours and defects. Cost per cup is calculated in the bean’s own currency (no FX conversion). Link a brew to a particle-size record.</div>
+    <div class="mini"><strong>Appearance &amp; colour</strong>Whole-bean photo estimates colour and mesh size (≥10 beans for mesh); bean-to-ground ΔE (Pro) compares colour in the same frame; measurement history in one place.</div>
+    <div class="mini"><strong>Flavour profile &amp; wheel</strong>Aggregates flavours, intensity, defects and ratings from your brews; generate a one-page flavour wheel image (sharing is Pro).</div>
+    <div class="mini"><strong>Suggestions &amp; alternates</strong>Bean detail → “What’s the best way to prepare it?”: preferred method, ratio, dose / temperature / time and the why. Free shows the pick + first reason; Pro shows full reasoning and alternates.</div>
+  </div>
+</section>
+
+<section id="setup">
+  <div class="seclabel">02 · HOW TO SHOOT</div>
+  <h2>How to shoot: white paper + reference + a thin layer</h2>
+  <img class="wideimg" src="guide-setup-en.png" alt="Setup diagram: flat white paper, bank card on the left, thin grounds on the right, phone 10–15 cm directly above" loading="lazy">
+  <div class="callout"><strong>The single most important thing: the reference sets the scale.</strong> The wrong reference, or the wrong size, scales every particle result up or down by the same ratio. We recommend a bank card — ISO/IEC 7810 ID-1, 85.60 × 53.98 mm, the same worldwide.</div>
+  <div class="split rev">
+    <figure><img class="shot" src="guide-reference-en.webp" alt="Settings → Calibration reference: bank card recommended, A4 / US Letter, coins by country, custom diameter" loading="lazy"><figcaption>Mine → Settings &amp; About → Calibration reference</figcaption></figure>
+    <div>
+      <h3>Choose your calibration reference first</h3>
+      <p>Path: <strong>Mine → Settings &amp; About → Calibration reference</strong>. Options:</p>
+      <ul>
+        <li><strong>Bank card (recommended)</strong>: any credit / debit card, flat and fully in frame; 85.60 × 53.98 mm globally.</li>
+        <li><strong>Coins</strong>: choose the exact coin you will place. Built-in presets include China ¥1 / 50 fen, US Quarter / Nickel / Dime / Penny, Euro 1€ / 50c / 20c, Japan ¥100 / ¥500, Canada Loonie, UK £2 / 20p — plus a custom round diameter (10–80 mm). Polygonal coins (e.g. the UK £1) are not auto-supported: use a card or paper.</li>
+        <li><strong>A4 / US Letter</strong>: the whole sheet must be in frame — best for far shots. For close-up espresso, use a bank card or coin.</li>
+      </ul>
+      <p class="note">A fresh install picks a regional default (mainland China → 1-yuan older coin; elsewhere → bank card). Changing it only affects the next analysis; old records stay unchanged.</p>
+    </div>
+  </div>
+  <h3>Five shooting rules</h3>
+  <div class="grid2">
+    <div class="mini"><strong>1 · Flat white paper</strong>Clean white paper on an evenly lit surface; avoid strong reflections and large shadows.</div>
+    <div class="mini"><strong>2 · Reference fully in frame</strong>Bank card flat, not glaring, all four edges visible; only one reference in the frame.</div>
+    <div class="mini"><strong>3 · Thin, loose grounds</strong>Spread a single thin layer; no piles or clumps. Clumps read as coarse particles and push D50 coarser.</div>
+    <div class="mini"><strong>4 · Phone 10–15 cm directly above</strong>Lens parallel to the paper; keep the reference wider than ~1/4 of the frame (except whole-sheet modes).</div>
+  </div>
+  <div class="callout warn"><strong>Don’t shoot too far:</strong> fine particles get missed, and count mean / D50 may read 20–30% coarser. The result page shows the lower measurable limit and a “Shot from a distance” / “Measurement limited” warning — move closer, focus clearly and retake. For espresso fines, use a bank card or coin up close.</div>
+  <figure style="margin-top:18px"><img class="wideimg" src="guide-shoot-en.webp" alt="Shoot sheet: instructions adapted to the current reference, with a change link" loading="lazy"><figcaption>The “Analyze a Photo” sheet adapts its instructions to your current reference; “Change” takes you back to Settings.</figcaption></figure>
+</section>
+
+<section id="result">
+  <div class="seclabel">03 · READING THE RESULT</div>
+  <h2>Reading the result: verdict first, then numbers</h2>
+  <div class="split">
+    <figure><img class="shot" src="guide-result-en.webp" alt="Analysis result: distribution verdict, average size, measurable lower limit and particle count" loading="lazy"><figcaption>Top of the result: verdict + big number + measurable limit</figcaption></figure>
+    <div>
+      <h3>1 · Distribution verdict</h3>
+      <p>The result opens with a <strong>distribution verdict</strong>: <strong>Pour-over</strong> (coarser), <strong>Espresso</strong> (finer), <strong>Transition zone</strong> (no verdict yet) or <strong>Measurement limited</strong>. It weighs <strong>volume D50, volume span and a measurable-floor quality gate</strong> — it does not guess from the count mean alone.</p>
+      <p>If a grinder and setting are bound, it also notes whether your recorded setting agrees with the measured distribution; if they conflict, the measurement wins and you are prompted to check the binding or retake.</p>
+      <h3>2 · The big number is “average size (count mean)”</h3>
+      <p>The large μm number is the count-weighted mean, with ± standard deviation. <strong>It is not D50.</strong> D10, D50 and D90 live in the table and distribution chart. The mean is sensitive to a few coarse particles, which is why the verdict doesn’t rely on it.</p>
+    </div>
+  </div>
+  <div class="split rev">
+    <div>
+      <h3>3 · Two distributions + stats table</h3>
+      <p>The outlined bars are the <strong>count distribution</strong> (“what size are most particles?”); the filled bars are the <strong>volume distribution</strong> (“which size holds most of the mass?”). Together they reveal coarse clumps at the tail.</p>
+      <ul>
+        <li><strong>D10 / D50 / D90</strong>: the size at the 10th / 50th / 90th percentile; D50 is the median.</li>
+        <li><strong>Span</strong>: (D90 − D10) ÷ D50. Smaller is tighter; larger mixes coarse and fine — broad isn’t automatically bad; read it with the brew.</li>
+        <li><strong>Lower measurable limit</strong>: finer particles are invisible; when the limit is high, D10 / D50 read coarser. Limit &gt;150μm, too few particles, missing volume stats or one particle dominating volume → <strong>Measurement limited</strong>.</li>
+        <li><strong>Chaff</strong>: pale flakes are counted separately and excluded from particle size.</li>
+      </ul>
+    </div>
+    <figure><img class="shot" src="guide-chart-en.webp" alt="Distribution chart and statistics table: count vs volume, D10/D50/D90, span and measurable limit" loading="lazy"><figcaption>Distribution chart + stats table</figcaption></figure>
+  </div>
+  <div class="callout"><strong>The result page may also show:</strong> a “shot from a distance” warning and retake advice, reasons the volume data is unavailable, out-of-range notes, comparison with the previous measurement, or a fines note. When you see “Measurement limited”, the best move is usually: move in to 15–20 cm, focus clearly, spread the grounds thinner and retake.</div>
+</section>
+
+<section id="manual">
+  <div class="seclabel">04 · QUICK-START MANUAL</div>
+  <h2>Quick-start manual: up and running in 5 minutes</h2>
+  <div class="steps">
+    <div class="step"><div class="stepno">1</div><div><h3>Set your reference (once)</h3><p>Open <strong>Mine → Settings &amp; About → Calibration reference</strong>. A <strong>bank card</strong> is recommended. If you use a coin, choose the exact coin you place; A4 / US Letter whole-sheet and a custom round diameter are also available. A wrong size scales every result by the same ratio.</p></div></div>
+    <div class="step"><div class="stepno">2</div><div><h3>Take a grounds photo</h3><p>Tap <strong>Particle Size → Analyze a Photo</strong> (or Library). Follow the setup above: flat white paper, reference on the left, thin single-layer grounds on the right, phone 10–15 cm directly above. Analysis starts automatically.</p><figure><img class="miniimg" src="guide-shoot-en.webp" alt="Analyze a Photo sheet with current reference guidance" loading="lazy"></figure></div></div>
+    <div class="step"><div class="stepno">3</div><div><h3>Read the result</h3><p>Start with the verdict (Pour-over / Espresso / Transition / Measurement limited), then the average size and D10 / D50 / D90 with the chart. Look out for the measurable-limit and distance warnings. If needed, tap <strong>Reanalyze with current algorithm</strong> at the bottom to recompute from the saved original (doesn’t use a free analysis).</p></div></div>
+    <div class="step"><div class="stepno">4</div><div><h3>Build your bean shelf</h3><p>Go to <strong>Beans → Scan a Bag</strong>: shoot or pick a bag photo; it fills bean name, roaster, country, region, altitude, variety, process, flavour notes, roast level and net weight (<strong>OCR supports Chinese / English labels; for Japanese, Korean and other scripts, fill in manually</strong>). Always check the recognised fields — everything is editable.</p><p>Enter net weight and price and pick the <strong>bean price currency</strong> (defaults to your region; 20 currencies available, e.g. USD / EUR / JPY). <strong>Changing currency changes the unit only — it never converts the amount.</strong> The detail page shows price per 100g and the resting / peak window.</p><figure><img class="miniimg" src="guide-beans-en.webp" alt="Bean shelf: name, roast level, price, peak window and flavours" loading="lazy"></figure></div></div>
+    <div class="step"><div class="stepno">5</div><div><h3>Log a brew</h3><p>Go to <strong>Brews → Log a Brew</strong>: dose, yield, time, water temperature, TDS / EY, rating, flavours and defects; link bean, grinder &amp; setting. The detail then shows four core stats: ratio, flow, <strong>cost per cup</strong> (in the bean’s currency) and extraction.</p><figure><img class="miniimg" src="guide-brew-en.webp" alt="Brew detail: four core stats, finished photo and advice" loading="lazy"></figure></div></div>
+    <div class="step"><div class="stepno">6</div><div><h3>Make the next cup better</h3><p>Bean detail → <strong>What’s the best way to prepare it?</strong> — a preferred recipe with ratio, dose, temperature, time and why, based on particle size, ratings, roast level and your usual method. Free shows the pick + first reason; Pro shows full reasoning and alternates.</p><figure><img class="miniimg" src="guide-recipe-en.webp" alt="Bean detail: recipe suggestions and reasoning" loading="lazy"></figure></div></div>
+    <div class="step"><div class="stepno">7</div><div><h3>Appearance, sharing, export (optional)</h3><p>Bean detail → <strong>Appearance &amp; color</strong> estimates whole-bean colour and mesh; <strong>bean–ground ΔE</strong> is Pro. Result → top-right <strong>Share / Export</strong> saves or shares the page (Pro). <strong>Mine → Flavors</strong> generates your flavour wheel.</p></div></div>
+  </div>
+  <figure style="margin-top:16px"><img class="wideimg" src="guide-settings-en.webp" alt="Settings &amp; About: language, calibration reference, privacy policy, contact support, restore purchase and version" loading="lazy"><figcaption>Settings &amp; About: language, calibration reference, privacy / support / restore purchase.</figcaption></figure>
+</section>
+
+<section id="plans">
+  <div class="seclabel">05 · FREE &amp; PRO</div>
+  <h2>Free to start. One-time Pro when you want more.</h2>
+  <table>
+    <thead><tr><th>Feature</th><th>Free</th><th class="pro">Pro (one-time purchase)</th></tr></thead>
+    <tbody>
+      <tr><td>Particle-size analyses</td><td>5 in your install month; then 1 per month</td><td class="pro">Unlimited</td></tr>
+      <tr><td>Measurement history</td><td>Latest 3</td><td class="pro">Full history &amp; trends</td></tr>
+      <tr><td>Bean shelf / brew logs / basic advice</td><td>Full access</td><td class="pro">Full access</td></tr>
+      <tr><td>Recipe reasoning</td><td>Pick + first reason</td><td class="pro">Full reasoning + alternates</td></tr>
+      <tr><td>Bean–ground ΔE</td><td>—</td><td class="pro">✓</td></tr>
+      <tr><td>Export / share reports</td><td>—</td><td class="pro">✓ (result, compare, brew, bean, flavour wheel)</td></tr>
+      <tr><td>Restore purchase</td><td colspan="2">Same Google account: Settings &amp; About → Restore purchase (or in the paywall). Uninstalling / reinstalling keeps Pro.</td></tr>
+    </tbody>
+  </table>
+  <ul>
+    <li><strong>Pro is a one-time purchase</strong> — not a subscription, no auto-renewal; tied to the Google account that bought it.</li>
+    <li>Price and currency are <strong>localised by Google Play</strong> (launch offer and standard price are shown in the store / in-app).</li>
+    <li>Free analyses reset each calendar month; re-running an old record does not use a free analysis.</li>
+    <li>There is no 7-day trial — the 5 analyses in your install month are the low-risk way to try it.</li>
+  </ul>
+</section>
+
+<section id="privacy">
+  <div class="seclabel">06 · PRIVATE BY DESIGN</div>
+  <h2>Your data stays on your phone</h2>
+  <div class="grid2">
+    <div class="mini"><strong>No account · no ads · no tracking</strong>No sign-up, no ad SDK, no analytics or crash-reporting SDK. The app does not request INTERNET / ACCESS_NETWORK_STATE, and has no network requests outside the app.</div>
+    <div class="mini"><strong>On-device processing</strong>Particle-size analysis, whole-bean colour and bag text recognition (Google ML Kit bundled models) all run on the device; images are not uploaded.</div>
+    <div class="mini"><strong>Location stripped from photos</strong>Saved analysis / library photos are re-encoded and EXIF location data is dropped. Keeping diagnostic originals is off by default (up to 12, clearable anytime).</div>
+    <div class="mini"><strong>No cloud backup</strong>Records and photos live in the app’s private storage; uninstalling or clearing app data removes all local records. Export what you want to keep first (Pro).</div>
+  </div>
+  <ul>
+    <li>Bean prices support 20 common currencies; default by system region and switchable per bean; <strong>display unit only — no FX conversion</strong>; totals are grouped per currency.</li>
+    <li>Reference: bank card (ISO/IEC 7810 ID-1, 85.60 × 53.98 mm) by default; round-coin presets for China, US, Eurozone, Japan, Canada and UK; custom round diameter; A4 / US Letter.</li>
+    <li>Bag OCR: Chinese / English packaging; other scripts are manual; recognised fields are always editable.</li>
+  </ul>
+  <div class="callout">Privacy policy: <a href="privacy.html">privacy.html</a> · Support: <a href="support.html">support.html</a> · Email: <a href="mailto:mailtowy+app@gmail.com">mailtowy+app@gmail.com</a> · <a href="https://github.com/theoneyue/grindiary-site/issues">GitHub Issues</a></div>
+</section>
+
+<section id="faq">
+  <div class="seclabel">07 · LIMITS &amp; FAQ</div>
+  <h2>Limits &amp; frequently asked questions</h2>
+  <div class="callout warn"><strong>This is a relative estimate tool, not a laboratory particle-size analyser.</strong> Results depend on distance, focus, paper, lighting, clumping and segmentation. Use it to compare <strong>your own shots</strong> and guide adjustments — not as a certified or absolute measurement.</div>
+  <div class="faq">
+    <details open><summary>Why does it say “Measurement limited — no verdict yet”?</summary><p>Common reasons: the measurable floor is high (&gt;150μm), too few particles (&lt;30), volume data missing, or a single coarse particle holds &gt;25% of the volume (clump-dominated). Move to 15–20 cm, focus clearly, spread the grounds thinner and retake — rather than trusting an unreliable band.</p></details>
+    <details><summary>Why isn’t the big number the same as D50?</summary><p>The big number is the count-weighted average size, which a few coarse particles can pull up. D50 is the median and is more robust; the distribution verdict uses <strong>volume D50 and volume span</strong> after a quality gate, not the count mean.</p></details>
+    <details><summary>Why do count D50 and volume D50 differ so much?</summary><p>Volume weights by diameter cubed, so coarse particles or clumps dominate it; count is more sensitive to fines. Showing both makes it visible that “many fines” and “coarse end holds the volume” can both be true. When one is more than ~2× the other, a clumping reminder appears.</p></details>
+    <details><summary>How does the lower measurable limit affect accuracy?</summary><p>Particles finer than the measurable floor are invisible in the photo and get missed, so D10 / D50 read coarser. For espresso fines, use a bank card or coin up close (10–15 cm); A4 / US Letter whole-sheet is better for pour-over and coarser.</p></details>
+    <details><summary>Can I use any coin?</summary><p>Only the listed <strong>round</strong> coin presets / a custom round diameter can auto-calibrate — and you must place that exact coin. Polygonal coins (UK £1, Australia 50c, etc.) are not auto-supported; use a bank card or paper. A wrong coin diameter scales every result by the same ratio.</p></details>
+    <details><summary>Why aren’t currencies converted or combined?</summary><p>Bean prices are reference values you enter in the currency you paid. Grindiary does no FX conversion; only the same currency is summed, and mixed currencies are shown separately (e.g. CN¥147 · US$32). Pro prices are localised by Google Play.</p></details>
+    <details><summary>Does bag OCR support other languages?</summary><p>The bundled OCR supports Chinese and Latin-script (English, etc.) packaging. Japanese, Korean, Arabic, Cyrillic and Thai currently need manual entry. Every recognised field stays editable and never blocks saving.</p></details>
+    <details><summary>How do I delete data or switch phones?</summary><p>Delete a single record from History / the list; clear all via system app-data clear or uninstall. There is no cloud backup or cross-device sync yet — export reports first if you need them. Pro is held by Google Play; on a new phone use the same Google account → Restore purchase.</p></details>
+    <details><summary>Is there an iOS version?</summary><p>Android (Google Play) comes first; iOS is planned for a later phase. This guide is based on the Android v1.0 UI.</p></details>
+  </div>
+  <p class="endnote">Guide version: v1.0 · 2026-12-22 · UI and features follow the shipped app version. Screenshots come from real/emulated English and Chinese builds; some demo data is for illustration only.</p>
+</section>
+
+<footer>
+  <div class="footerlinks"><a href="index.html">Home</a><a href="guide-zh.html">中文指南</a><a href="support.html">Support</a><a href="privacy.html">Privacy policy</a><a href="https://github.com/theoneyue/grindiary-site">GitHub repository</a></div>
+  Grindiary · 小咖书 — Coffee notebook &amp; grind analysis<br>
+  © 2026 Grindiary · Relative estimation tool, not a laboratory measuring device.
+</footer>
+</main>
+</body>
+</html>

@@ -9,3 +9,78 @@ header{display:flex;align-items:center;gap:14px;margin-bottom:22px}
 .dot{width:34px;height:34px;border-radius:7px;background:var(--accent);display:inline-block;position:relative}
 .dot:after{content:"";position:absolute;left:7px;top:13px;width:20px;height:8px;background:radial-gradient(circle at 20% 80%,var(--paper) 2px,transparent 2.6px),radial-gradient(circle at 42% 35%,var(--paper) 3.5px,transparent 4px),radial-gradient(circle at 66% 55%,var(--paper) 2.8px,transparent 3.3px),radial-gradient(circle at 84% 80%,var(--paper) 1.8px,transparent 2.3px);border-bottom:2px solid var(--paper)}
 footer{margin-top:44px;color:var(--muted);font-size:13px;border-top:1px solid var(--line);padding-top:16px}
+
+/* ---------- D-315: product guide (bilingual, illustrated) ---------- */
+body.guide main{max-width:1000px;padding:28px 24px 72px}
+body.guide .topnav{display:flex;justify-content:space-between;align-items:center;gap:12px;font-size:14px;margin-bottom:26px;flex-wrap:wrap}
+body.guide .topnav a{text-decoration:none;color:var(--accent);font-weight:bold}
+body.guide .topnav a.active{text-decoration:underline;text-underline-offset:3px}
+body.guide .hero{padding:8px 0 6px}
+body.guide .hero h1{font-size:44px;line-height:1.18;letter-spacing:-.01em;margin:6px 0 10px}
+body.guide .hero .sub{font-size:19px;color:var(--muted);margin:0 0 18px}
+body.guide .hero .lead{font-size:18px;line-height:1.8;max-width:780px;margin:0 0 18px}
+body.guide .hero figure{margin:22px 0 10px}
+body.guide .hero figure img{width:100%;border-radius:16px;display:block;border:1px solid var(--line)}
+body.guide .metaline{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:14px 0 6px;font-size:13px;color:var(--muted)}
+body.guide .badge{display:inline-block;padding:3px 10px;border:1px solid var(--line);border-radius:999px;background:#fff9f0;font-size:12px;color:var(--accent);letter-spacing:.03em}
+body.guide .toc{display:flex;gap:8px;flex-wrap:wrap;margin:22px 0 30px;padding:14px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+body.guide .toc a{font-size:14px;text-decoration:none;padding:4px 10px;border-radius:999px;background:#efe6d9;color:var(--ink)}
+body.guide .toc a:hover{background:var(--accent);color:var(--paper)}
+body.guide section{margin:42px 0 0;scroll-margin-top:20px}
+body.guide h2{font-size:30px;line-height:1.24;margin:0 0 4px;letter-spacing:-.01em}
+body.guide h2 .num{display:inline-block;min-width:34px;color:var(--accent)}
+body.guide .seclabel{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--accent);font-weight:bold;margin-bottom:4px}
+body.guide h3{font-size:19px;margin:24px 0 6px}
+body.guide p{margin:8px 0}
+body.guide .lead{font-size:17px;color:var(--ink)}
+body.guide .pillars{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:20px 0 8px}
+body.guide .pillar{background:#fffaf2;border:1px solid var(--line);border-radius:14px;padding:14px 14px 12px}
+body.guide .pillar strong{display:block;font-size:16px;margin-bottom:4px}
+body.guide .pillar span{font-size:13px;color:var(--muted);line-height:1.6}
+body.guide .split{display:grid;grid-template-columns:1.15fr .85fr;gap:30px;align-items:center;margin:20px 0}
+body.guide .split.rev{grid-template-columns:.85fr 1.15fr}
+body.guide .shot{width:100%;max-width:270px;border-radius:24px;display:block;margin:0 auto;border:1px solid var(--line);box-shadow:0 12px 30px rgba(53,38,26,.12)}
+body.guide figure{margin:0}
+body.guide figcaption{font-size:12.5px;color:var(--muted);text-align:center;margin-top:8px;line-height:1.5}
+body.guide .wideimg{width:100%;border-radius:16px;display:block;border:1px solid var(--line);margin:14px 0 4px}
+body.guide .callout{border-left:3px solid var(--accent);background:#fffaf2;padding:12px 16px;border-radius:0 10px 10px 0;margin:16px 0;font-size:15px}
+body.guide .callout strong{color:var(--accent)}
+body.guide .warn{border-left-color:#a45a2a;background:#fbefe1}
+body.guide .grid2{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin:14px 0}
+body.guide .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin:16px 0}
+body.guide .mini{background:#fffaf2;border:1px solid var(--line);border-radius:12px;padding:13px 15px;font-size:14px}
+body.guide .mini strong{display:block;margin-bottom:3px;font-size:15px}
+body.guide table{width:100%;border-collapse:collapse;margin:14px 0;font-size:14.5px;background:#fffaf2;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+body.guide th,body.guide td{padding:10px 12px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+body.guide tr:last-child td{border-bottom:none}
+body.guide th{background:#eee3d3;font-size:13px}
+body.guide td:first-child{width:30%;font-weight:bold}
+body.guide .pro{color:#8f4a2c}
+body.guide .steps{counter-reset:step;margin:16px 0}
+body.guide .step{display:grid;grid-template-columns:40px 1fr;gap:14px;margin:16px 0;align-items:start}
+body.guide .stepno{width:34px;height:34px;border-radius:50%;background:var(--accent);color:var(--paper);display:flex;align-items:center;justify-content:center;font-weight:bold;font-size:16px;margin-top:2px}
+body.guide .step h3{margin:0 0 2px}
+body.guide .step p{font-size:14.5px;color:#4a3d35;margin:4px 0}
+body.guide .step .miniimg{max-width:200px;border-radius:16px;margin-top:8px;border:1px solid var(--line)}
+body.guide ul{padding-left:20px}body.guide li{margin:5px 0}
+body.guide .faq details{border-bottom:1px solid var(--line);padding:10px 0}
+body.guide .faq summary{cursor:pointer;font-weight:bold;font-size:16px}
+body.guide .faq p{font-size:14.5px;color:#4a3d35}
+body.guide .footerlinks{display:flex;gap:14px;flex-wrap:wrap;font-size:14px;margin:10px 0 4px}
+body.guide .endnote{font-size:12.5px;color:var(--muted);margin-top:18px}
+body.guide .imgnote{font-size:12px;color:var(--muted);text-align:center;margin-top:6px}
+@media(max-width:760px){
+  body.guide .hero h1{font-size:33px}
+  body.guide .pillars{grid-template-columns:1fr 1fr}
+  body.guide .split,body.guide .split.rev{grid-template-columns:1fr;gap:18px}
+  body.guide .grid2,body.guide .grid3{grid-template-columns:1fr}
+  body.guide .shot{max-width:230px}
+  body.guide table{font-size:13px}body.guide th,body.guide td{padding:8px 8px}
+  body.guide .step{grid-template-columns:34px 1fr;gap:10px}
+  body.guide .step .miniimg{max-width:170px}
+}
+
+/* landing CTA */
+.cta-row{display:flex;gap:10px;flex-wrap:wrap;margin:18px 0 8px}
+.cta{display:inline-block;padding:9px 16px;border-radius:999px;background:var(--accent);color:var(--paper);text-decoration:none;font-weight:bold;font-size:14px}
+.cta.alt{background:transparent;color:var(--accent);border:1px solid var(--accent)}
